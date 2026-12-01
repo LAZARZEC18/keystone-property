@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:01:22.741Z",
+ "updated": "2026-12-01T01:51:12.033Z",
  "lenders": 90,
  "rows": 7993,
  "best": {
@@ -15,32 +15,32 @@
    {
     "lender": "MoveBank",
     "product": "Investor P&I No Offset Mortgage",
-    "rate": 6.24,
+    "rate": 6.44,
     "comparison": 6.3,
     "lvrMax": 80,
     "url": "https://move.bank/loans/home-loans"
    },
    {
-    "lender": "MoveBank",
-    "product": "Investor P&I No Offset Mortgage",
-    "rate": 6.34,
-    "comparison": null,
+    "lender": "Northern Inland Credit Union",
+    "product": "Dream Home Loan New Borrowing INV",
+    "rate": 6.49,
+    "comparison": 6.83,
+    "lvrMax": null,
+    "url": "https://www.nicu.com.au/home-loans/dream-home-loan"
+   },
+   {
+    "lender": "Virgin Money",
+    "product": "Lite Home Loan",
+    "rate": 6.49,
+    "comparison": 6.52,
     "lvrMax": 80,
-    "url": "https://move.bank/loans/home-loans"
+    "url": "https://virginmoney.com.au/home-loans"
    },
    {
     "lender": "MoveBank",
     "product": "Investor P&I No Offset Mortgage",
-    "rate": 6.39,
-    "comparison": 6.45,
-    "lvrMax": 90,
-    "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "MoveBank",
-    "product": "Investor P&I With Offset Mortgage",
-    "rate": 6.44,
-    "comparison": 6.5,
+    "rate": 6.54,
+    "comparison": null,
     "lvrMax": 80,
     "url": "https://move.bank/loans/home-loans"
    }
@@ -97,6 +97,14 @@
     "url": "https://www.capricornian.com.au/loans/home-loans/premium-choice-loan/"
    },
    {
+    "lender": "MoveBank",
+    "product": "Investor P&I No Offset Mortgage",
+    "rate": 6.49,
+    "comparison": 6.38,
+    "lvrMax": null,
+    "url": "https://move.bank/loans/home-loans"
+   },
+   {
     "lender": "Coastline Bank",
     "product": "Fixed Rate Investment Loan",
     "rate": 6.49,
@@ -119,14 +127,6 @@
     "comparison": 7.6,
     "lvrMax": null,
     "url": "https://www.themutual.com.au/borrow/home-loans/package-home-loan/"
-   },
-   {
-    "lender": "Unity Bank",
-    "product": "Fixed Rate Home Loan - Property Investor - P&I - 24 mths",
-    "rate": 6.55,
-    "comparison": 6.65,
-    "lvrMax": null,
-    "url": "https://www.unity.bank/home-loans/invest-in-property/fixed-rate-home-loan-property-investor/"
    }
   ],
   "INV_PI_fixed3": [
@@ -155,20 +155,20 @@
     "url": "https://www.communityfirst.com.au/products/go-basic-fixed-home-loan-investment/"
    },
    {
+    "lender": "MoveBank",
+    "product": "Investor P&I No Offset Mortgage",
+    "rate": 6.49,
+    "comparison": 6.4,
+    "lvrMax": null,
+    "url": "https://move.bank/loans/home-loans"
+   },
+   {
     "lender": "Coastline Bank",
     "product": "Fixed Rate Investment Loan",
     "rate": 6.49,
     "comparison": 6.82,
     "lvrMax": 80,
     "url": "https://www.coastline.com.au/personal/home-loans"
-   },
-   {
-    "lender": "Summerland Bank",
-    "product": "Fixed Rate Investment Loan",
-    "rate": 6.51,
-    "comparison": 6.77,
-    "lvrMax": null,
-    "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
    }
   ],
   "INV_PI_fixed5": [
@@ -225,34 +225,34 @@
    {
     "lender": "MoveBank",
     "product": "Investor IO No Offset Mortgage",
-    "rate": 6.44,
-    "comparison": null,
-    "lvrMax": 80,
-    "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "MoveBank",
-    "product": "Investor IO No Offset Mortgage",
-    "rate": 6.54,
-    "comparison": null,
-    "lvrMax": 80,
-    "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "MoveBank",
-    "product": "Investor IO No Offset Mortgage",
-    "rate": 6.59,
-    "comparison": null,
-    "lvrMax": 90,
-    "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "MoveBank",
-    "product": "Investor IO With Offset Mortgage",
     "rate": 6.64,
     "comparison": null,
     "lvrMax": 80,
     "url": "https://move.bank/loans/home-loans"
+   },
+   {
+    "lender": "Maitland Mutual",
+    "product": "Package Home Loan",
+    "rate": 6.64,
+    "comparison": 6.98,
+    "lvrMax": null,
+    "url": "https://www.themutual.com.au/borrow/home-loans/package-home-loan/"
+   },
+   {
+    "lender": "SWSbank",
+    "product": "Investment Home Loan - Interest Only",
+    "rate": 6.65,
+    "comparison": 6.65,
+    "lvrMax": null,
+    "url": "https://www.swsbank.com.au/loans/investor-home-loans/all-investment-home-loans/"
+   },
+   {
+    "lender": "SWSbank",
+    "product": "Investment Home Loan - Interest Only",
+    "rate": 6.65,
+    "comparison": null,
+    "lvrMax": null,
+    "url": "https://www.swsbank.com.au/loans/investor-home-loans/all-investment-home-loans/"
    }
   ],
   "INV_IO_fixed1": [
@@ -433,14 +433,6 @@
     "url": "https://brokenhill.bank/choice-home-loan"
    },
    {
-    "lender": "MoveBank",
-    "product": "Owner Occupier P&I No Offset Mortgage",
-    "rate": 6.09,
-    "comparison": 6.15,
-    "lvrMax": 80,
-    "url": "https://move.bank/loans/home-loans"
-   },
-   {
     "lender": "Northern Inland Credit Union",
     "product": "Value Home Loan - Owner Occupied",
     "rate": 6.19,
@@ -451,18 +443,26 @@
    {
     "lender": "MoveBank",
     "product": "Owner Occupier P&I No Offset Mortgage",
-    "rate": 6.19,
-    "comparison": null,
+    "rate": 6.29,
+    "comparison": 6.15,
     "lvrMax": 80,
     "url": "https://move.bank/loans/home-loans"
    },
    {
-    "lender": "MoveBank",
-    "product": "Owner Occupier P&I No Offset Mortgage",
+    "lender": "Maitland Mutual",
+    "product": "Budget Home Loan",
     "rate": 6.29,
-    "comparison": 6.35,
-    "lvrMax": 90,
-    "url": "https://move.bank/loans/home-loans"
+    "comparison": 6.29,
+    "lvrMax": null,
+    "url": "https://www.themutual.com.au/borrow/home-loans/budget-home-loan/"
+   },
+   {
+    "lender": "Maitland Mutual",
+    "product": "Budget Home Loan",
+    "rate": 6.29,
+    "comparison": 6.29,
+    "lvrMax": null,
+    "url": "https://www.themutual.com.au/borrow/home-loans/budget-home-loan/"
    }
   ],
   "OO_PI_fixed1": [
@@ -509,6 +509,14 @@
   ],
   "OO_PI_fixed2": [
    {
+    "lender": "MoveBank",
+    "product": "Owner Occupier P&I No Offset Mortgage",
+    "rate": 6.34,
+    "comparison": 6.23,
+    "lvrMax": null,
+    "url": "https://move.bank/loans/home-loans"
+   },
+   {
     "lender": "The Capricornian",
     "product": "Premium Choice Home Loan",
     "rate": 6.34,
@@ -539,14 +547,6 @@
     "comparison": 6.44,
     "lvrMax": null,
     "url": "https://www.unity.bank/home-loans/buy-or-refinance/fixed-rate-home-loan/"
-   },
-   {
-    "lender": "SWSbank",
-    "product": "Optimum 2 Year Fixed Rate Home Loan",
-    "rate": 6.35,
-    "comparison": null,
-    "lvrMax": null,
-    "url": "https://www.swsbank.com.au/loans/owner-occupied-home-loans/all-owner-occupied-home-loans/"
    }
   ],
   "OO_PI_fixed3": [
@@ -568,14 +568,6 @@
    },
    {
     "lender": "Credit Union SA",
-    "product": "3-Year Fixed Home Loan Package Principal and Interest",
-    "rate": 6.29,
-    "comparison": 7.01,
-    "lvrMax": null,
-    "url": "https://www.creditunionsa.com.au/loans/home-loans/home-loan-package/"
-   },
-   {
-    "lender": "Credit Union SA",
     "product": "3-Year Fixed 40 Year Home Loan Package",
     "rate": 6.29,
     "comparison": 7.49,
@@ -583,12 +575,20 @@
     "url": "https://www.creditunionsa.com.au/loans/home-loans/40-year-home-loan"
    },
    {
-    "lender": "Unity Bank",
-    "product": "Fixed Rate Home Loan - Owner Occupier - P&I - 36 mths",
-    "rate": 6.35,
-    "comparison": 6.44,
+    "lender": "Credit Union SA",
+    "product": "3-Year Fixed Home Loan Package Principal and Interest",
+    "rate": 6.29,
+    "comparison": 7.01,
     "lvrMax": null,
-    "url": "https://www.unity.bank/home-loans/buy-or-refinance/fixed-rate-home-loan/"
+    "url": "https://www.creditunionsa.com.au/loans/home-loans/home-loan-package/"
+   },
+   {
+    "lender": "MoveBank",
+    "product": "Owner Occupier P&I No Offset Mortgage",
+    "rate": 6.34,
+    "comparison": 6.25,
+    "lvrMax": null,
+    "url": "https://move.bank/loans/home-loans"
    }
   ],
   "OO_PI_fixed5": [
@@ -637,33 +637,9 @@
    {
     "lender": "MoveBank",
     "product": "Owner Occupier IO No Offset Mortgage",
-    "rate": 6.09,
-    "comparison": null,
-    "lvrMax": 80,
-    "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "MoveBank",
-    "product": "Owner Occupier IO No Offset Mortgage",
-    "rate": 6.19,
-    "comparison": null,
-    "lvrMax": 80,
-    "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "MoveBank",
-    "product": "Owner Occupier IO With Offset Mortgage",
     "rate": 6.29,
     "comparison": null,
     "lvrMax": 80,
-    "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "MoveBank",
-    "product": "Owner Occupier IO No Offset Mortgage",
-    "rate": 6.29,
-    "comparison": null,
-    "lvrMax": 90,
     "url": "https://move.bank/loans/home-loans"
    },
    {
@@ -671,8 +647,32 @@
     "product": "Owner Occupier IO No Offset Mortgage",
     "rate": 6.39,
     "comparison": null,
-    "lvrMax": 95,
+    "lvrMax": 80,
     "url": "https://move.bank/loans/home-loans"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Discounted Great Rate Home Loan - Variable Interest Only Owner Occupied",
+    "rate": 6.44,
+    "comparison": 6.39,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
+   },
+   {
+    "lender": "Bank of us",
+    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
+    "rate": 6.44,
+    "comparison": 6.48,
+    "lvrMax": 90,
+    "url": "https://bankofus.com.au/home-loans"
+   },
+   {
+    "lender": "Bank of us",
+    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
+    "rate": 6.44,
+    "comparison": 6.51,
+    "lvrMax": null,
+    "url": "https://bankofus.com.au/home-loans"
    }
   ],
   "OO_IO_fixed1": [
@@ -848,7 +848,7 @@
     "lender": "Virgin Money",
     "product": "Lite Home Loan",
     "rate": 6.49,
-    "comparison": 6.51,
+    "comparison": 6.52,
     "lvrMax": 80,
     "url": "https://virginmoney.com.au/home-loans"
    },
@@ -1074,7 +1074,7 @@
     "lender": "ME Bank",
     "product": "EconoME Home Loan",
     "rate": 6.79,
-    "comparison": 6.8,
+    "comparison": 6.82,
     "lvrMax": 80,
     "url": "https://www.mebank.com.au/home-loans/"
    },
@@ -1276,7 +1276,7 @@
     "lender": "Virgin Money",
     "product": "Lite Home Loan",
     "rate": 6.34,
-    "comparison": 6.36,
+    "comparison": 6.37,
     "lvrMax": 80,
     "url": "https://virginmoney.com.au/home-loans"
    },
