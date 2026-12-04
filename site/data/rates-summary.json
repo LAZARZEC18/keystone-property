@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T07:01:10.724Z",
- "lenders": 87,
- "rows": 7521,
+ "updated": "2026-12-04T07:51:19.327Z",
+ "lenders": 89,
+ "rows": 7936,
  "best": {
   "INV_PI_variable": [
    {
@@ -89,6 +89,14 @@
   ],
   "INV_PI_fixed2": [
    {
+    "lender": "Easy Street",
+    "product": "2 Year Fixed Home Loan - Investment (Principal and Interest)",
+    "rate": 6.19,
+    "comparison": 6.52,
+    "lvrMax": null,
+    "url": "https://easystreet.com.au/fixed-home-loan"
+   },
+   {
     "lender": "The Capricornian",
     "product": "Premium Choice Investment Loan",
     "rate": 6.44,
@@ -119,14 +127,6 @@
     "comparison": 6.93,
     "lvrMax": 80,
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
-   },
-   {
-    "lender": "Coastline Bank",
-    "product": "Fixed Rate Investment Loan",
-    "rate": 6.49,
-    "comparison": 6.85,
-    "lvrMax": 80,
-    "url": "https://www.coastline.com.au/personal/home-loans"
    }
   ],
   "INV_PI_fixed3": [
@@ -137,6 +137,14 @@
     "comparison": 6.5,
     "lvrMax": null,
     "url": "https://easystreet.com.au/fixed-home-loan"
+   },
+   {
+    "lender": "Summerland Bank",
+    "product": "Fixed Rate Investment Loan",
+    "rate": 6.32,
+    "comparison": 7.06,
+    "lvrMax": null,
+    "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
    },
    {
     "lender": "Community First Bank",
@@ -161,14 +169,6 @@
     "comparison": 6.9,
     "lvrMax": 80,
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
-   },
-   {
-    "lender": "Community First Bank",
-    "product": "GO Basic 3 Year Fixed Home Loan - Investment LVR 80% (Principal and Interest)",
-    "rate": 6.49,
-    "comparison": 6.65,
-    "lvrMax": 80,
-    "url": "https://www.communityfirst.com.au/products/go-basic-fixed-home-loan-investment/"
    }
   ],
   "INV_PI_fixed5": [
@@ -299,6 +299,14 @@
   ],
   "INV_IO_fixed2": [
    {
+    "lender": "Easy Street",
+    "product": "2 Year Fixed Home Loan - Investment (Interest Only)",
+    "rate": 6.49,
+    "comparison": 6.57,
+    "lvrMax": null,
+    "url": "https://easystreet.com.au/fixed-home-loan"
+   },
+   {
     "lender": "Maitland Mutual",
     "product": "Package Home Loan",
     "rate": 6.54,
@@ -329,17 +337,17 @@
     "comparison": 8,
     "lvrMax": 80,
     "url": "https://www.anz.com.au/personal/home-loans/fixed-rate/?CID=af:obank:hl"
-   },
-   {
-    "lender": "IMB Bank",
-    "product": "2 year Fixed Rate Home Loan",
-    "rate": 6.69,
-    "comparison": 7.04,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
    }
   ],
   "INV_IO_fixed3": [
+   {
+    "lender": "Regional Australia Bank",
+    "product": "Home Loan (Fixed Investor)",
+    "rate": 6.47,
+    "comparison": 6.69,
+    "lvrMax": 80,
+    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
+   },
    {
     "lender": "Easy Street",
     "product": "3 Year Fixed Home Loan - Investment (Interest Only)",
@@ -347,14 +355,6 @@
     "comparison": 6.58,
     "lvrMax": null,
     "url": "https://easystreet.com.au/fixed-home-loan"
-   },
-   {
-    "lender": "Regional Australia Bank",
-    "product": "Home Loan (Fixed Investor)",
-    "rate": 6.57,
-    "comparison": 6.72,
-    "lvrMax": 80,
-    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
     "lender": "Maitland Mutual",
@@ -509,6 +509,14 @@
   ],
   "OO_PI_fixed2": [
    {
+    "lender": "Easy Street",
+    "product": "2 Year Fixed Home Loan - Owner-Occupied (Principal and Interest)",
+    "rate": 6.19,
+    "comparison": 6.52,
+    "lvrMax": null,
+    "url": "https://easystreet.com.au/fixed-home-loan"
+   },
+   {
     "lender": "MoveBank",
     "product": "Owner Occupier P&I No Offset Mortgage",
     "rate": 6.34,
@@ -539,17 +547,17 @@
     "comparison": 7.14,
     "lvrMax": 80,
     "url": "https://www.capricornian.com.au/loans/home-loans/premium-choice-loan/"
-   },
-   {
-    "lender": "Orange Credit Union",
-    "product": "Premium Home Loan Fixed 24 mths P&I Owner Occupied",
-    "rate": 6.34,
-    "comparison": 6.43,
-    "lvrMax": null,
-    "url": "https://www.bankorange.com.au/online-forms/home-loan-application/"
    }
   ],
   "OO_PI_fixed3": [
+   {
+    "lender": "Summerland Bank",
+    "product": "Fixed Rate Loan",
+    "rate": 6.14,
+    "comparison": 6.87,
+    "lvrMax": null,
+    "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
+   },
    {
     "lender": "Easy Street",
     "product": "3 Year Fixed Home Loan - Owner-Occupied (Principal and Interest)",
@@ -557,6 +565,14 @@
     "comparison": 6.5,
     "lvrMax": null,
     "url": "https://easystreet.com.au/fixed-home-loan"
+   },
+   {
+    "lender": "Regional Australia Bank",
+    "product": "Home Loan (Fixed Owner Occupied)",
+    "rate": 6.29,
+    "comparison": 6.5,
+    "lvrMax": 80,
+    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
     "lender": "Community First Bank",
@@ -567,28 +583,12 @@
     "url": "https://www.communityfirst.com.au/products/boost-package-home-loan-fixed/"
    },
    {
-    "lender": "Credit Union SA",
-    "product": "3-Year Fixed 40 Year Home Loan Package",
+    "lender": "Summerland Bank",
+    "product": "Fixed Rate Loan",
     "rate": 6.29,
-    "comparison": 7.49,
-    "lvrMax": 80,
-    "url": "https://www.creditunionsa.com.au/loans/home-loans/40-year-home-loan"
-   },
-   {
-    "lender": "Credit Union SA",
-    "product": "3-Year Fixed Home Loan Package Principal and Interest",
-    "rate": 6.29,
-    "comparison": 7.01,
+    "comparison": 7.02,
     "lvrMax": null,
-    "url": "https://www.creditunionsa.com.au/loans/home-loans/home-loan-package/"
-   },
-   {
-    "lender": "Macquarie Bank",
-    "product": "Macquarie Basic Home Loan",
-    "rate": 6.29,
-    "comparison": 6.53,
-    "lvrMax": 80,
-    "url": "https://www.macquarie.com.au/home-loans/basic-home-loan.html"
+    "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
    }
   ],
   "OO_PI_fixed5": [
@@ -659,20 +659,20 @@
     "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    },
    {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
-    "rate": 6.44,
-    "comparison": 6.48,
-    "lvrMax": 90,
-    "url": "https://bankofus.com.au/home-loans"
+    "lender": "Queensland Country Bank",
+    "product": "Home Loan-Package",
+    "rate": 6.49,
+    "comparison": 6.5,
+    "lvrMax": 80,
+    "url": "https://www.queenslandcountry.bank/Banking/home-loans/"
    },
    {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
-    "rate": 6.44,
-    "comparison": 6.51,
-    "lvrMax": null,
-    "url": "https://bankofus.com.au/home-loans"
+    "lender": "MoveBank",
+    "product": "Owner Occupier IO With Offset Mortgage",
+    "rate": 6.49,
+    "comparison": null,
+    "lvrMax": 80,
+    "url": "https://move.bank/loans/home-loans"
    }
   ],
   "OO_IO_fixed1": [
@@ -696,7 +696,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.59,
-    "comparison": 6.5,
+    "comparison": 6.73,
     "lvrMax": 90,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -704,7 +704,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.59,
-    "comparison": 6.52,
+    "comparison": 6.75,
     "lvrMax": null,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -712,7 +712,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Loan",
     "rate": 6.59,
-    "comparison": 6.48,
+    "comparison": 6.71,
     "lvrMax": 80,
     "url": "https://bankofus.com.au/home-loans"
    }
@@ -738,7 +738,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.59,
-    "comparison": 6.51,
+    "comparison": 6.72,
     "lvrMax": 90,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -746,7 +746,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.59,
-    "comparison": 6.54,
+    "comparison": 6.74,
     "lvrMax": null,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -754,12 +754,20 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Loan",
     "rate": 6.59,
-    "comparison": 6.49,
+    "comparison": 6.7,
     "lvrMax": 80,
     "url": "https://bankofus.com.au/home-loans"
    }
   ],
   "OO_IO_fixed3": [
+   {
+    "lender": "Regional Australia Bank",
+    "product": "Home Loan (Fixed Owner Occupied)",
+    "rate": 6.54,
+    "comparison": 6.57,
+    "lvrMax": 80,
+    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
+   },
    {
     "lender": "Greater Bank",
     "product": "Ultimate Packaged Home Loan - Fixed 3 Year Interest Only Owner Occupied",
@@ -780,7 +788,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.64,
-    "comparison": 6.54,
+    "comparison": 6.72,
     "lvrMax": 90,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -788,16 +796,8 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.64,
-    "comparison": 6.57,
+    "comparison": 6.74,
     "lvrMax": null,
-    "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Loan",
-    "rate": 6.64,
-    "comparison": 6.52,
-    "lvrMax": 80,
     "url": "https://bankofus.com.au/home-loans"
    }
   ],
@@ -989,8 +989,8 @@
    {
     "lender": "Regional Australia Bank",
     "product": "Home Loan (Fixed Investor)",
-    "rate": 6.57,
-    "comparison": 6.72,
+    "rate": 6.47,
+    "comparison": 6.69,
     "lvrMax": 80,
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
@@ -1183,8 +1183,8 @@
    {
     "lender": "Regional Australia Bank",
     "product": "Home Loan (Fixed Investor)",
-    "rate": 6.57,
-    "comparison": 6.72,
+    "rate": 6.47,
+    "comparison": 6.69,
     "lvrMax": 80,
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
@@ -1255,12 +1255,12 @@
     "url": "https://www.anz.com.au/personal/home-loans/fixed-rate/?CID=af:obank:hl"
    },
    {
-    "lender": "Newcastle Permanent",
-    "product": "Premium Plus Package Fixed Rate Home Loan Investment Interest Only",
+    "lender": "AMP",
+    "product": "Professional Package",
     "rate": 6.89,
-    "comparison": 8.15,
+    "comparison": 7.21,
     "lvrMax": 80,
-    "url": "https://www.newcastlepermanent.com.au/personal/home-loans/premium-plus-package-fixed"
+    "url": "https://www.amp.com.au/home-loans/interest-rates-fees"
    }
   ],
   "OO_PI_variable_national": [
@@ -1391,6 +1391,14 @@
   ],
   "OO_PI_fixed3_national": [
    {
+    "lender": "Regional Australia Bank",
+    "product": "Home Loan (Fixed Owner Occupied)",
+    "rate": 6.29,
+    "comparison": 6.5,
+    "lvrMax": 80,
+    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
+   },
+   {
     "lender": "Macquarie Bank",
     "product": "Macquarie Basic Home Loan",
     "rate": 6.29,
@@ -1405,14 +1413,6 @@
     "comparison": 6.75,
     "lvrMax": 80,
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
-   },
-   {
-    "lender": "Regional Australia Bank",
-    "product": "Home Loan (Fixed Owner Occupied)",
-    "rate": 6.41,
-    "comparison": 6.53,
-    "lvrMax": 80,
-    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
     "lender": "Greater Bank",
@@ -1483,36 +1483,36 @@
     "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    },
    {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
-    "rate": 6.44,
-    "comparison": 6.48,
-    "lvrMax": 90,
-    "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
-    "rate": 6.44,
-    "comparison": 6.51,
-    "lvrMax": null,
-    "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Loan",
-    "rate": 6.44,
-    "comparison": 6.46,
-    "lvrMax": 80,
-    "url": "https://bankofus.com.au/home-loans"
-   },
-   {
     "lender": "Bendigo Bank",
     "product": "First Home Buyers (Bendigo Complete Home Loan)",
     "rate": 6.68,
     "comparison": 6.9,
     "lvrMax": null,
     "url": "https://www.bendigobank.com.au/personal/home-loans/government-support/"
+   },
+   {
+    "lender": "Bendigo Bank",
+    "product": "Single Parents (Bendigo Complete Home Loan)",
+    "rate": 6.68,
+    "comparison": 6.9,
+    "lvrMax": null,
+    "url": "https://www.bendigobank.com.au/personal/home-loans/government-support/"
+   },
+   {
+    "lender": "Bank of us",
+    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
+    "rate": 6.69,
+    "comparison": 6.74,
+    "lvrMax": 90,
+    "url": "https://bankofus.com.au/home-loans"
+   },
+   {
+    "lender": "Bank of us",
+    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
+    "rate": 6.69,
+    "comparison": 6.76,
+    "lvrMax": null,
+    "url": "https://bankofus.com.au/home-loans"
    }
   ],
   "OO_IO_fixed1_national": [
@@ -1528,7 +1528,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.59,
-    "comparison": 6.5,
+    "comparison": 6.73,
     "lvrMax": 90,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -1536,7 +1536,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.59,
-    "comparison": 6.52,
+    "comparison": 6.75,
     "lvrMax": null,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -1544,7 +1544,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Loan",
     "rate": 6.59,
-    "comparison": 6.48,
+    "comparison": 6.71,
     "lvrMax": 80,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -1570,7 +1570,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.59,
-    "comparison": 6.51,
+    "comparison": 6.72,
     "lvrMax": 90,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -1578,7 +1578,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.59,
-    "comparison": 6.54,
+    "comparison": 6.74,
     "lvrMax": null,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -1586,7 +1586,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Loan",
     "rate": 6.59,
-    "comparison": 6.49,
+    "comparison": 6.7,
     "lvrMax": 80,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -1600,6 +1600,14 @@
    }
   ],
   "OO_IO_fixed3_national": [
+   {
+    "lender": "Regional Australia Bank",
+    "product": "Home Loan (Fixed Owner Occupied)",
+    "rate": 6.54,
+    "comparison": 6.57,
+    "lvrMax": 80,
+    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
+   },
    {
     "lender": "Greater Bank",
     "product": "Ultimate Packaged Home Loan - Fixed 3 Year Interest Only Owner Occupied",
@@ -1620,7 +1628,7 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.64,
-    "comparison": 6.54,
+    "comparison": 6.72,
     "lvrMax": 90,
     "url": "https://bankofus.com.au/home-loans"
    },
@@ -1628,16 +1636,8 @@
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.64,
-    "comparison": 6.57,
+    "comparison": 6.74,
     "lvrMax": null,
-    "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Loan",
-    "rate": 6.64,
-    "comparison": 6.52,
-    "lvrMax": 80,
     "url": "https://bankofus.com.au/home-loans"
    }
   ],
@@ -1684,5 +1684,5 @@
    }
   ]
  },
- "medianInvestorVariable": 7.19
+ "medianInvestorVariable": 7.14
 }
