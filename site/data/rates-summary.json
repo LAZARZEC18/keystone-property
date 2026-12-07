@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:23:49.015Z",
+ "updated": "2026-12-07T07:55:42.659Z",
  "lenders": 90,
  "rows": 7974,
  "best": {
@@ -721,8 +721,8 @@
    {
     "lender": "Orange Credit Union",
     "product": "Premium Home Loan Fixed 24 mths Interest Only Owner Occupied",
-    "rate": 6.44,
-    "comparison": 6.53,
+    "rate": 6.55,
+    "comparison": 6.95,
     "lvrMax": null,
     "url": "https://www.bankorange.com.au/online-forms/home-loan-application/"
    },
