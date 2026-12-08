@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T07:55:42.659Z",
- "lenders": 90,
- "rows": 7974,
+ "updated": "2026-12-08T01:52:48.169Z",
+ "lenders": 89,
+ "rows": 7955,
  "best": {
   "INV_PI_variable": [
    {
@@ -1684,5 +1684,5 @@
    }
   ]
  },
- "medianInvestorVariable": 7.18
+ "medianInvestorVariable": 7.19
 }
