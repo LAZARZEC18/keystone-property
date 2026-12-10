@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-10T02:55:34.981Z",
- "lenders": 89,
- "rows": 7862,
+ "updated": "2026-12-10T22:29:11.636Z",
+ "lenders": 88,
+ "rows": 7878,
  "best": {
   "INV_PI_variable": [
    {
     "lender": "Northern Inland Credit Union",
     "product": "Value Home Loan - Investment",
-    "rate": 6.19,
-    "comparison": 6.23,
+    "rate": 6.39,
+    "comparison": 6.43,
     "lvrMax": null,
     "url": "https://www.nicu.com.au/home-loans/value-home-loan"
    },
@@ -21,12 +21,12 @@
     "url": "https://move.bank/loans/home-loans"
    },
    {
-    "lender": "Northern Inland Credit Union",
-    "product": "Dream Home Loan New Borrowing INV",
+    "lender": "Qudos Bank",
+    "product": "Low Cost Home Loan",
     "rate": 6.49,
-    "comparison": 6.83,
-    "lvrMax": null,
-    "url": "https://www.nicu.com.au/home-loans/dream-home-loan"
+    "comparison": 6.49,
+    "lvrMax": 80,
+    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
    },
    {
     "lender": "Virgin Money",
@@ -425,20 +425,20 @@
   ],
   "OO_PI_variable": [
    {
-    "lender": "Northern Inland Credit Union",
-    "product": "Value Home Loan - Owner Occupied",
-    "rate": 6.19,
-    "comparison": 6.23,
-    "lvrMax": null,
-    "url": "https://www.nicu.com.au/home-loans/value-home-loan"
-   },
-   {
     "lender": "Broken Hill Bank",
     "product": "Choice Home Loan",
     "rate": 6.19,
     "comparison": 6.24,
     "lvrMax": null,
     "url": "https://brokenhill.bank/choice-home-loan"
+   },
+   {
+    "lender": "Qudos Bank",
+    "product": "Low Cost Home Loan",
+    "rate": 6.29,
+    "comparison": 6.29,
+    "lvrMax": 80,
+    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
    },
    {
     "lender": "MoveBank",
@@ -475,14 +475,6 @@
     "url": "https://www.nicu.com.au/home-loans/value-home-loan-1-year-fixed-special-offer"
    },
    {
-    "lender": "Northern Inland Credit Union",
-    "product": "Smart Home Loan Fixed 12M",
-    "rate": 6.29,
-    "comparison": 7.48,
-    "lvrMax": null,
-    "url": "https://www.nicu.com.au/home-loans/smart-home-loan"
-   },
-   {
     "lender": "The Capricornian",
     "product": "Premium Choice Home Loan",
     "rate": 6.34,
@@ -505,6 +497,14 @@
     "comparison": 6.62,
     "lvrMax": null,
     "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
+   },
+   {
+    "lender": "Regional Australia Bank",
+    "product": "Home Loan (Fixed Owner Occupied)",
+    "rate": 6.39,
+    "comparison": 6.55,
+    "lvrMax": 80,
+    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    }
   ],
   "OO_PI_fixed2": [
@@ -845,6 +845,14 @@
   ],
   "INV_PI_variable_national": [
    {
+    "lender": "Qudos Bank",
+    "product": "Low Cost Home Loan",
+    "rate": 6.49,
+    "comparison": 6.49,
+    "lvrMax": 80,
+    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
+   },
+   {
     "lender": "Virgin Money",
     "product": "Lite Home Loan",
     "rate": 6.49,
@@ -875,14 +883,6 @@
     "comparison": 6.6,
     "lvrMax": null,
     "url": "https://up.com.au/home-loans"
-   },
-   {
-    "lender": "Greater Bank",
-    "product": "Discounted Great Rate Home Loan - Variable Investment",
-    "rate": 6.69,
-    "comparison": 6.7,
-    "lvrMax": null,
-    "url": "https://www.greater.com.au/personal/home-loans/investment-great-rate-home-loan"
    }
   ],
   "INV_PI_fixed1_national": [
@@ -1063,6 +1063,14 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
+    "lender": "Qudos Bank",
+    "product": "Low Cost Home Loan",
+    "rate": 6.74,
+    "comparison": 6.6,
+    "lvrMax": 80,
+    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
+   },
+   {
     "lender": "Greater Bank",
     "product": "Discounted Great Rate Home Loan - Variable Interest Only Investment",
     "rate": 6.79,
@@ -1085,14 +1093,6 @@
     "comparison": 6.81,
     "lvrMax": null,
     "url": "https://www.bendigobank.com.au/personal/home-loans/express-home-loan/"
-   },
-   {
-    "lender": "Bank First",
-    "product": "Basic Investment Loan Variable IO LVR 70-80%",
-    "rate": 6.83,
-    "comparison": 6.8,
-    "lvrMax": 80,
-    "url": "https://www.bankfirst.com.au/loans/home-loans/basic-home-loan-investment"
    }
   ],
   "INV_IO_fixed1_national": [
@@ -1265,6 +1265,14 @@
   ],
   "OO_PI_variable_national": [
    {
+    "lender": "Qudos Bank",
+    "product": "Low Cost Home Loan",
+    "rate": 6.29,
+    "comparison": 6.29,
+    "lvrMax": 80,
+    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
+   },
+   {
     "lender": "Virgin Money",
     "product": "Lite Home Loan",
     "rate": 6.34,
@@ -1295,14 +1303,6 @@
     "comparison": 6.3,
     "lvrMax": 80,
     "url": "https://www.unloan.com.au/"
-   },
-   {
-    "lender": "Newcastle Permanent",
-    "product": "Real Deal Home Loan Principal and Interest",
-    "rate": 6.44,
-    "comparison": 6.48,
-    "lvrMax": 80,
-    "url": "https://www.newcastlepermanent.com.au/personal/home-loans/real-deal-home-loan"
    }
   ],
   "OO_PI_fixed1_national": [
@@ -1483,6 +1483,14 @@
     "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    },
    {
+    "lender": "Qudos Bank",
+    "product": "Low Cost Home Loan",
+    "rate": 6.54,
+    "comparison": 6.4,
+    "lvrMax": 80,
+    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
+   },
+   {
     "lender": "Bendigo Bank",
     "product": "First Home Buyers (Bendigo Complete Home Loan)",
     "rate": 6.68,
@@ -1504,14 +1512,6 @@
     "rate": 6.69,
     "comparison": 6.74,
     "lvrMax": 90,
-    "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
-    "rate": 6.69,
-    "comparison": 6.76,
-    "lvrMax": null,
     "url": "https://bankofus.com.au/home-loans"
    }
   ],
