@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T22:29:11.636Z",
- "lenders": 88,
- "rows": 7878,
+ "updated": "2026-12-11T14:56:27.166Z",
+ "lenders": 86,
+ "rows": 7661,
  "best": {
   "INV_PI_variable": [
    {
@@ -903,6 +903,14 @@
     "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
    },
    {
+    "lender": "Hume Bank",
+    "product": "MyBlue 1 Year Fix Investment P+I (60.01 - 80.00% LVR)",
+    "rate": 6.59,
+    "comparison": 6.81,
+    "lvrMax": 80,
+    "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
+   },
+   {
     "lender": "Macquarie Bank",
     "product": "Macquarie Basic Home Loan",
     "rate": 6.64,
@@ -917,14 +925,6 @@
     "comparison": 6.97,
     "lvrMax": 80,
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
-   },
-   {
-    "lender": "Greater Bank",
-    "product": "Ultimate Packaged Home Loan - Fixed 1 Year Investment",
-    "rate": 6.69,
-    "comparison": 8.67,
-    "lvrMax": null,
-    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
    }
   ],
   "INV_PI_fixed2_national": [
@@ -1121,20 +1121,20 @@
     "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
    },
    {
+    "lender": "Hume Bank",
+    "product": "MyBlue 1 Year Fix Investment I/O (60.01 - 80.00% LVR)",
+    "rate": 6.69,
+    "comparison": 6.82,
+    "lvrMax": 80,
+    "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
+   },
+   {
     "lender": "Greater Bank",
     "product": "Ultimate Packaged Home Loan - Fixed 1 Year Interest Only Investment",
     "rate": 6.79,
     "comparison": 8.68,
     "lvrMax": null,
     "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
-   },
-   {
-    "lender": "Newcastle Permanent",
-    "product": "Premium Plus Package Fixed Rate Home Loan Investment Interest Only",
-    "rate": 6.79,
-    "comparison": 8.75,
-    "lvrMax": 80,
-    "url": "https://www.newcastlepermanent.com.au/personal/home-loans/premium-plus-package-fixed"
    }
   ],
   "INV_IO_fixed2_national": [
@@ -1163,20 +1163,20 @@
     "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
    },
    {
+    "lender": "Hume Bank",
+    "product": "MyBlue 2 Year Fix Investment I/O (60.01 - 80.00% LVR)",
+    "rate": 6.69,
+    "comparison": 6.81,
+    "lvrMax": 80,
+    "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
+   },
+   {
     "lender": "Bendigo Bank",
     "product": "Bendigo Easy Home Loan",
     "rate": 6.74,
     "comparison": 6.75,
     "lvrMax": 80,
     "url": "https://www.brokers.bendigobank.com.au/"
-   },
-   {
-    "lender": "Bendigo Bank",
-    "product": "Bendigo Express Home Loan",
-    "rate": 6.74,
-    "comparison": 6.81,
-    "lvrMax": null,
-    "url": "https://www.bendigobank.com.au/personal/home-loans/express-home-loan/"
    }
   ],
   "INV_IO_fixed3_national": [
