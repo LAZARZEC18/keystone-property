@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T14:56:27.166Z",
- "lenders": 86,
- "rows": 7661,
+ "updated": "2026-12-12T09:27:51.644Z",
+ "lenders": 85,
+ "rows": 7873,
  "best": {
   "INV_PI_variable": [
    {
@@ -677,14 +677,6 @@
   ],
   "OO_IO_fixed1": [
    {
-    "lender": "Orange Credit Union",
-    "product": "Premium Home Loan Fixed 12 mths Interest Only Owner Occupied",
-    "rate": 6.54,
-    "comparison": 6.55,
-    "lvrMax": null,
-    "url": "https://www.bankorange.com.au/online-forms/home-loan-application/"
-   },
-   {
     "lender": "Greater Bank",
     "product": "Ultimate Packaged Home Loan - Fixed 1 Year Interest Only Owner Occupied",
     "rate": 6.59,
@@ -715,17 +707,17 @@
     "comparison": 6.71,
     "lvrMax": 80,
     "url": "https://bankofus.com.au/home-loans"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 1 Year Interest Only Owner Occupied",
+    "rate": 6.64,
+    "comparison": 8.18,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    }
   ],
   "OO_IO_fixed2": [
-   {
-    "lender": "Orange Credit Union",
-    "product": "Premium Home Loan Fixed 24 mths Interest Only Owner Occupied",
-    "rate": 6.55,
-    "comparison": 6.95,
-    "lvrMax": null,
-    "url": "https://www.bankorange.com.au/online-forms/home-loan-application/"
-   },
    {
     "lender": "Greater Bank",
     "product": "Ultimate Packaged Home Loan - Fixed 2 Year Interest Only Owner Occupied",
@@ -757,6 +749,14 @@
     "comparison": 6.7,
     "lvrMax": 80,
     "url": "https://bankofus.com.au/home-loans"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 2 Year Interest Only Owner Occupied",
+    "rate": 6.64,
+    "comparison": 8.01,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    }
   ],
   "OO_IO_fixed3": [
@@ -1684,5 +1684,5 @@
    }
   ]
  },
- "medianInvestorVariable": 7.19
+ "medianInvestorVariable": 7.18
 }
