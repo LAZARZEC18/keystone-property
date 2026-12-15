@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T13:55:32.138Z",
- "lenders": 85,
- "rows": 7685,
+ "updated": "2026-12-15T13:52:40.442Z",
+ "lenders": 86,
+ "rows": 7912,
  "best": {
   "INV_PI_variable": [
    {
@@ -89,14 +89,6 @@
   ],
   "INV_PI_fixed2": [
    {
-    "lender": "Easy Street",
-    "product": "2 Year Fixed Home Loan - Investment (Principal and Interest)",
-    "rate": 6.19,
-    "comparison": 6.52,
-    "lvrMax": null,
-    "url": "https://easystreet.com.au/fixed-home-loan"
-   },
-   {
     "lender": "The Capricornian",
     "product": "Premium Choice Investment Loan",
     "rate": 6.44,
@@ -127,17 +119,17 @@
     "comparison": 6.93,
     "lvrMax": 80,
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
+   },
+   {
+    "lender": "Coastline Bank",
+    "product": "Fixed Rate Investment Loan",
+    "rate": 6.49,
+    "comparison": 6.85,
+    "lvrMax": 80,
+    "url": "https://www.coastline.com.au/personal/home-loans"
    }
   ],
   "INV_PI_fixed3": [
-   {
-    "lender": "Easy Street",
-    "product": "3 Year Fixed Home Loan - Investment (Principal and Interest)",
-    "rate": 6.24,
-    "comparison": 6.5,
-    "lvrMax": null,
-    "url": "https://easystreet.com.au/fixed-home-loan"
-   },
    {
     "lender": "Summerland Bank",
     "product": "Fixed Rate Investment Loan",
@@ -145,14 +137,6 @@
     "comparison": 7.06,
     "lvrMax": null,
     "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
-   },
-   {
-    "lender": "Community First Bank",
-    "product": "Boost Package Home Loan - 3 Year Fixed - Investment LVR 80% (Principal and Interest)",
-    "rate": 6.39,
-    "comparison": 7,
-    "lvrMax": 80,
-    "url": "https://www.communityfirst.com.au/products/boost-package-home-loan-fixed-investment/"
    },
    {
     "lender": "Macquarie Bank",
@@ -169,6 +153,22 @@
     "comparison": 6.9,
     "lvrMax": 80,
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
+   },
+   {
+    "lender": "Regional Australia Bank",
+    "product": "Home Loan (Fixed Investor)",
+    "rate": 6.47,
+    "comparison": 6.69,
+    "lvrMax": 80,
+    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
+   },
+   {
+    "lender": "Summerland Bank",
+    "product": "Fixed Rate Investment Loan",
+    "rate": 6.47,
+    "comparison": 7.21,
+    "lvrMax": null,
+    "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
    }
   ],
   "INV_PI_fixed5": [
@@ -205,12 +205,12 @@
     "url": "https://www.bankfirst.com.au/loans/home-loans/complete-home-loan-investment"
    },
    {
-    "lender": "IMB Bank",
-    "product": "5 year Fixed Rate Home Loan",
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 5 Year Investment",
     "rate": 6.79,
-    "comparison": 7.01,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
+    "comparison": 8.07,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
    }
   ],
   "INV_IO_variable": [
@@ -223,6 +223,14 @@
     "url": "https://themaccu.com.au/home-loans/first-home-buyers/australian-government-5-deposit-scheme/"
    },
    {
+    "lender": "Easy Street",
+    "product": "Smart Sense Variable Home Loan - Investment (Interest Only)",
+    "rate": 6.54,
+    "comparison": 6.65,
+    "lvrMax": null,
+    "url": "https://easystreet.com.au/products/smart-sense-variable-home-loan/"
+   },
+   {
     "lender": "Bendigo Bank",
     "product": "Bendigo Express Home Loan",
     "rate": 6.59,
@@ -231,28 +239,20 @@
     "url": "https://www.bendigobank.com.au/personal/home-loans/express-home-loan/"
    },
    {
+    "lender": "Community First Bank",
+    "product": "Core Variable Home Loan - Investment LVR 80% (Interest Only)",
+    "rate": 6.64,
+    "comparison": 6.73,
+    "lvrMax": 80,
+    "url": "https://communityfirst.com.au/tools/rates-and-fees"
+   },
+   {
     "lender": "MoveBank",
     "product": "Investor IO No Offset Mortgage",
     "rate": 6.64,
     "comparison": null,
     "lvrMax": 80,
     "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "Maitland Mutual",
-    "product": "Package Home Loan",
-    "rate": 6.64,
-    "comparison": 6.98,
-    "lvrMax": null,
-    "url": "https://www.themutual.com.au/borrow/home-loans/package-home-loan/"
-   },
-   {
-    "lender": "SWSbank",
-    "product": "Investment Home Loan - Interest Only",
-    "rate": 6.65,
-    "comparison": 6.65,
-    "lvrMax": null,
-    "url": "https://www.swsbank.com.au/loans/investor-home-loans/all-investment-home-loans/"
    }
   ],
   "INV_IO_fixed1": [
@@ -263,6 +263,14 @@
     "comparison": 6.75,
     "lvrMax": 80,
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
+   },
+   {
+    "lender": "Easy Street",
+    "product": "1 Year Fixed Home Loan - Investment (Interest Only)",
+    "rate": 6.54,
+    "comparison": 6.63,
+    "lvrMax": null,
+    "url": "https://easystreet.com.au/products/smart-sense-fixed-home-loan/"
    },
    {
     "lender": "Maitland Mutual",
@@ -281,30 +289,22 @@
     "url": "https://www.anz.com.au/personal/home-loans/fixed-rate/?CID=af:obank:hl"
    },
    {
-    "lender": "Unity Bank",
-    "product": "Fixed Rate Home Loan - Property Investor - I/O - 12 mths",
-    "rate": 6.65,
-    "comparison": 6.75,
-    "lvrMax": null,
-    "url": "https://www.unity.bank/home-loans/invest-in-property/fixed-rate-home-loan-property-investor/"
-   },
-   {
-    "lender": "IMB Bank",
-    "product": "1 year Fixed Rate Home Loan",
-    "rate": 6.69,
-    "comparison": 7.07,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
+    "lender": "Community First Bank",
+    "product": "Core 1 Year Fixed Home Loan - Investment LVR 80% (Interest Only)",
+    "rate": 6.64,
+    "comparison": 6.74,
+    "lvrMax": 80,
+    "url": "https://communityfirst.com.au/tools/rates-and-fees"
    }
   ],
   "INV_IO_fixed2": [
    {
     "lender": "Easy Street",
     "product": "2 Year Fixed Home Loan - Investment (Interest Only)",
-    "rate": 6.49,
+    "rate": 6.54,
     "comparison": 6.57,
     "lvrMax": null,
-    "url": "https://easystreet.com.au/fixed-home-loan"
+    "url": "https://easystreet.com.au/products/smart-sense-fixed-home-loan/"
    },
    {
     "lender": "Maitland Mutual",
@@ -323,20 +323,20 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
+    "lender": "Community First Bank",
+    "product": "GO Basic 2 Year Fixed Home Loan - Investment LVR 80% (Interest Only)",
+    "rate": 6.64,
+    "comparison": 6.77,
+    "lvrMax": 80,
+    "url": "https://communityfirst.com.au/tools/rates-and-fees"
+   },
+   {
     "lender": "Unity Bank",
     "product": "Fixed Rate Home Loan - Property Investor - I/O - 24 mths",
     "rate": 6.65,
     "comparison": 6.75,
     "lvrMax": null,
     "url": "https://www.unity.bank/home-loans/invest-in-property/fixed-rate-home-loan-property-investor/"
-   },
-   {
-    "lender": "ANZ",
-    "product": "Fixed Rate home loan",
-    "rate": 6.69,
-    "comparison": 8,
-    "lvrMax": 80,
-    "url": "https://www.anz.com.au/personal/home-loans/fixed-rate/?CID=af:obank:hl"
    }
   ],
   "INV_IO_fixed3": [
@@ -354,7 +354,15 @@
     "rate": 6.54,
     "comparison": 6.58,
     "lvrMax": null,
-    "url": "https://easystreet.com.au/fixed-home-loan"
+    "url": "https://easystreet.com.au/products/smart-sense-fixed-home-loan/"
+   },
+   {
+    "lender": "Community First Bank",
+    "product": "GO Basic 3 Year Fixed Home Loan - Investment LVR 80% (Interest Only)",
+    "rate": 6.64,
+    "comparison": 6.73,
+    "lvrMax": 80,
+    "url": "https://communityfirst.com.au/tools/rates-and-fees"
    },
    {
     "lender": "Maitland Mutual",
@@ -371,14 +379,6 @@
     "comparison": 6.75,
     "lvrMax": null,
     "url": "https://unity.bank/home-loans/invest-in-property/fixed-rate-home-loan-property-investor/"
-   },
-   {
-    "lender": "Community First Bank",
-    "product": "Boost Package Home Loan - 3 Year Fixed - Investment LVR 80% (Interest Only)",
-    "rate": 6.69,
-    "comparison": 7.08,
-    "lvrMax": 80,
-    "url": "https://www.communityfirst.com.au/products/boost-package-home-loan-fixed-investment/"
    }
   ],
   "INV_IO_fixed5": [
@@ -415,12 +415,12 @@
     "url": "https://www.gcmutual.bank/products/home-loans/fixed-rate-home-loan-property-investor/"
    },
    {
-    "lender": "ANZ",
-    "product": "Fixed Rate home loan",
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 5 Year Interest Only Investment",
     "rate": 6.89,
-    "comparison": 7.7,
-    "lvrMax": 80,
-    "url": "https://www.anz.com.au/personal/home-loans/fixed-rate/?CID=af:obank:hl"
+    "comparison": 8.12,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
    }
   ],
   "OO_PI_variable": [
@@ -509,14 +509,6 @@
   ],
   "OO_PI_fixed2": [
    {
-    "lender": "Easy Street",
-    "product": "2 Year Fixed Home Loan - Owner-Occupied (Principal and Interest)",
-    "rate": 6.19,
-    "comparison": 6.52,
-    "lvrMax": null,
-    "url": "https://easystreet.com.au/fixed-home-loan"
-   },
-   {
     "lender": "MoveBank",
     "product": "Owner Occupier P&I No Offset Mortgage",
     "rate": 6.34,
@@ -547,6 +539,14 @@
     "comparison": 7.14,
     "lvrMax": 80,
     "url": "https://www.capricornian.com.au/loans/home-loans/premium-choice-loan/"
+   },
+   {
+    "lender": "Maitland Mutual",
+    "product": "Package Home Loan",
+    "rate": 6.34,
+    "comparison": 7.06,
+    "lvrMax": null,
+    "url": "https://www.themutual.com.au/borrow/home-loans/package-home-loan/"
    }
   ],
   "OO_PI_fixed3": [
@@ -559,14 +559,6 @@
     "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
    },
    {
-    "lender": "Easy Street",
-    "product": "3 Year Fixed Home Loan - Owner-Occupied (Principal and Interest)",
-    "rate": 6.24,
-    "comparison": 6.5,
-    "lvrMax": null,
-    "url": "https://easystreet.com.au/fixed-home-loan"
-   },
-   {
     "lender": "Regional Australia Bank",
     "product": "Home Loan (Fixed Owner Occupied)",
     "rate": 6.29,
@@ -575,20 +567,28 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
-    "lender": "Community First Bank",
-    "product": "Boost Package Home Loan - 3 Year Fixed - Owner-Occupied LVR 80% (Principal and Interest)",
-    "rate": 6.29,
-    "comparison": 6.84,
-    "lvrMax": 80,
-    "url": "https://www.communityfirst.com.au/products/boost-package-home-loan-fixed/"
-   },
-   {
     "lender": "Summerland Bank",
     "product": "Fixed Rate Loan",
     "rate": 6.29,
     "comparison": 7.02,
     "lvrMax": null,
     "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
+   },
+   {
+    "lender": "Summerland Bank",
+    "product": "Fixed Rate Loan",
+    "rate": 6.29,
+    "comparison": 6.91,
+    "lvrMax": null,
+    "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
+   },
+   {
+    "lender": "Credit Union SA",
+    "product": "3-Year Fixed 40 Year Home Loan Package",
+    "rate": 6.29,
+    "comparison": 7.49,
+    "lvrMax": 80,
+    "url": "https://www.creditunionsa.com.au/loans/home-loans/40-year-home-loan"
    }
   ],
   "OO_PI_fixed5": [
@@ -651,6 +651,14 @@
     "url": "https://move.bank/loans/home-loans"
    },
    {
+    "lender": "Greater Bank",
+    "product": "Discounted Great Rate Home Loan - Variable Interest Only Owner Occupied",
+    "rate": 6.49,
+    "comparison": 6.44,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
+   },
+   {
     "lender": "Queensland Country Bank",
     "product": "Home Loan-Package",
     "rate": 6.49,
@@ -665,17 +673,17 @@
     "comparison": null,
     "lvrMax": 80,
     "url": "https://move.bank/loans/home-loans"
-   },
-   {
-    "lender": "MoveBank",
-    "product": "Owner Occupier IO No Offset Mortgage",
-    "rate": 6.49,
-    "comparison": null,
-    "lvrMax": 90,
-    "url": "https://move.bank/loans/home-loans"
    }
   ],
   "OO_IO_fixed1": [
+   {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 1 Year Interest Only Owner Occupied",
+    "rate": 6.59,
+    "comparison": 8.32,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
+   },
    {
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
@@ -701,23 +709,23 @@
     "url": "https://bankofus.com.au/home-loans"
    },
    {
-    "lender": "Regional Australia Bank",
-    "product": "Home Loan (Fixed Owner Occupied)",
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 1 Year Interest Only Owner Occupied",
     "rate": 6.64,
-    "comparison": 6.58,
-    "lvrMax": 80,
-    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
-   },
-   {
-    "lender": "Australian Mutual Bank",
-    "product": "Your Way Plus Fixed Interest Only Home Loan",
-    "rate": 6.64,
-    "comparison": 6.84,
-    "lvrMax": 80,
-    "url": "https://australianmutual.bank/loans/home-loans/your-way-plus-owner-occupier-home-loan/"
+    "comparison": 8.18,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    }
   ],
   "OO_IO_fixed2": [
+   {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 2 Year Interest Only Owner Occupied",
+    "rate": 6.59,
+    "comparison": 8.17,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
+   },
    {
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
@@ -743,20 +751,12 @@
     "url": "https://bankofus.com.au/home-loans"
    },
    {
-    "lender": "Queensland Country Bank",
-    "product": "Home Loan-Package Fixed Rate",
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 2 Year Interest Only Owner Occupied",
     "rate": 6.64,
-    "comparison": 6.81,
-    "lvrMax": 80,
-    "url": "https://www.queenslandcountry.bank/banking/"
-   },
-   {
-    "lender": "Unity Bank",
-    "product": "Fixed Rate Home Loan - Owner Occupier - I/O - 24 mths",
-    "rate": 6.65,
-    "comparison": 6.74,
+    "comparison": 8.01,
     "lvrMax": null,
-    "url": "https://www.unity.bank/home-loans/buy-or-refinance/fixed-rate-home-loan/"
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    }
   ],
   "OO_IO_fixed3": [
@@ -769,6 +769,22 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 3 Year Interest Only Owner Occupied",
+    "rate": 6.59,
+    "comparison": 8.03,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 3 Year Interest Only Owner Occupied",
+    "rate": 6.64,
+    "comparison": 7.86,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
+   },
+   {
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.64,
@@ -783,25 +799,25 @@
     "comparison": 6.74,
     "lvrMax": null,
     "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Loan",
-    "rate": 6.64,
-    "comparison": 6.7,
-    "lvrMax": 80,
-    "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Unity Bank",
-    "product": "Fixed Rate Home Loan - Owner Occupier - I/O - 36 mths",
-    "rate": 6.65,
-    "comparison": 6.74,
-    "lvrMax": null,
-    "url": "https://www.unity.bank/home-loans/buy-or-refinance/fixed-rate-home-loan/"
    }
   ],
   "OO_IO_fixed5": [
+   {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 5 Year Interest Only Owner Occupied",
+    "rate": 6.69,
+    "comparison": 7.83,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 5 Year Interest Only Owner Occupied",
+    "rate": 6.74,
+    "comparison": 7.65,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
+   },
    {
     "lender": "Macquarie Bank",
     "product": "Macquarie Basic Home Loan",
@@ -825,22 +841,6 @@
     "comparison": 6.89,
     "lvrMax": null,
     "url": "https://www.unity.bank/home-loans/buy-or-refinance/fixed-rate-home-loan/"
-   },
-   {
-    "lender": "IMB Bank",
-    "product": "5 year Fixed Rate Home Loan",
-    "rate": 6.89,
-    "comparison": 6.89,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
-   },
-   {
-    "lender": "AMP",
-    "product": "First Home Loan",
-    "rate": 6.93,
-    "comparison": 6.76,
-    "lvrMax": 80,
-    "url": "https://www.amp.com.au/home-loans/interest-rates-fees"
    }
   ],
   "INV_PI_variable_national": [
@@ -1045,12 +1045,12 @@
     "url": "https://www.bankfirst.com.au/loans/home-loans/complete-home-loan-investment"
    },
    {
-    "lender": "IMB Bank",
-    "product": "5 year Fixed Rate Home Loan",
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 5 Year Investment",
     "rate": 6.79,
-    "comparison": 7.01,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
+    "comparison": 8.07,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
    }
   ],
   "INV_IO_variable_national": [
@@ -1129,12 +1129,12 @@
     "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
    },
    {
-    "lender": "Newcastle Permanent",
-    "product": "Premium Plus Package Fixed Rate Home Loan Investment Interest Only",
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 1 Year Interest Only Investment",
     "rate": 6.79,
-    "comparison": 8.75,
-    "lvrMax": 80,
-    "url": "https://www.newcastlepermanent.com.au/personal/home-loans/premium-plus-package-fixed"
+    "comparison": 8.68,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
    }
   ],
   "INV_IO_fixed2_national": [
@@ -1205,20 +1205,20 @@
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
    },
    {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 3 Year Interest Only Investment",
+    "rate": 6.74,
+    "comparison": 8.33,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
+   },
+   {
     "lender": "Bank First",
     "product": "Premier Package Home Loan Investment 3 year fixed IO LVR<80%",
     "rate": 6.74,
     "comparison": 7.15,
     "lvrMax": 80,
     "url": "https://www.bankfirst.com.au/loans/home-loans/premier-package-home-loan"
-   },
-   {
-    "lender": "IMB Bank",
-    "product": "3 year Fixed Rate Home Loan",
-    "rate": 6.79,
-    "comparison": 7.05,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
    }
   ],
   "INV_IO_fixed5_national": [
@@ -1247,20 +1247,20 @@
     "url": "https://www.bankfirst.com.au/loans/home-loans/premier-package-home-loan"
    },
    {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 5 Year Interest Only Investment",
+    "rate": 6.89,
+    "comparison": 8.12,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
+   },
+   {
     "lender": "ANZ",
     "product": "Fixed Rate home loan",
     "rate": 6.89,
     "comparison": 7.7,
     "lvrMax": 80,
     "url": "https://www.anz.com.au/personal/home-loans/fixed-rate/?CID=af:obank:hl"
-   },
-   {
-    "lender": "AMP",
-    "product": "Professional Package",
-    "rate": 6.89,
-    "comparison": 7.21,
-    "lvrMax": 80,
-    "url": "https://www.amp.com.au/home-loans/interest-rates-fees"
    }
   ],
   "OO_PI_variable_national": [
@@ -1281,6 +1281,14 @@
     "url": "https://virginmoney.com.au/home-loans"
    },
    {
+    "lender": "Greater Bank",
+    "product": "Discounted Great Rate Home Loan - Variable Owner Occupied",
+    "rate": 6.39,
+    "comparison": 6.4,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
+   },
+   {
     "lender": "Bendigo Bank",
     "product": "Bendigo Express Home Loan",
     "rate": 6.39,
@@ -1295,14 +1303,6 @@
     "comparison": 6.32,
     "lvrMax": 80,
     "url": "https://www.unloan.com.au/"
-   },
-   {
-    "lender": "Newcastle Permanent",
-    "product": "Real Deal Home Loan Principal and Interest",
-    "rate": 6.44,
-    "comparison": 6.48,
-    "lvrMax": 80,
-    "url": "https://www.newcastlepermanent.com.au/personal/home-loans/real-deal-home-loan"
    }
   ],
   "OO_PI_fixed1_national": [
@@ -1313,6 +1313,14 @@
     "comparison": 6.55,
     "lvrMax": 80,
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 1 Year Owner Occupied",
+    "rate": 6.49,
+    "comparison": 8.32,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
    },
    {
     "lender": "IMB Bank",
@@ -1337,14 +1345,6 @@
     "comparison": 6.83,
     "lvrMax": 80,
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
-   },
-   {
-    "lender": "Hume Bank",
-    "product": "MyBlue 1 Year Fix O/Occ P+I (60.01 -80.00% LVR)",
-    "rate": 6.49,
-    "comparison": 6.67,
-    "lvrMax": 80,
-    "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
    }
   ],
   "OO_PI_fixed2_national": [
@@ -1381,12 +1381,12 @@
     "url": "https://up.com.au/home-loans"
    },
    {
-    "lender": "Beyond Bank Australia",
-    "product": "Total Home Loan Package",
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 2 Year Owner Occupied",
     "rate": 6.49,
-    "comparison": 7.35,
+    "comparison": 8.15,
     "lvrMax": null,
-    "url": "https://www.beyondbank.com.au/home-loans/total-home-loan-package"
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
    }
   ],
   "OO_PI_fixed3_national": [
@@ -1423,12 +1423,12 @@
     "url": "https://www.bankfirst.com.au/loans/home-loans/premier-package-home-loan"
    },
    {
-    "lender": "Beyond Bank Australia",
-    "product": "Total Home Loan Package",
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 3 Year Owner Occupied",
     "rate": 6.49,
-    "comparison": 7.29,
+    "comparison": 8,
     "lvrMax": null,
-    "url": "https://www.beyondbank.com.au/home-loans/total-home-loan-package"
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
    }
   ],
   "OO_PI_fixed5_national": [
@@ -1465,15 +1465,23 @@
     "url": "https://www.bankfirst.com.au/loans/home-loans/complete-home-loan-owner-occupied"
    },
    {
-    "lender": "Newcastle Permanent",
-    "product": "Premium Plus Package Fixed Rate Home Loan Principal and Interest",
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 5 Year Owner Occupied",
     "rate": 6.59,
-    "comparison": 7.84,
-    "lvrMax": 80,
-    "url": "https://www.newcastlepermanent.com.au/personal/home-loans/premium-plus-package-fixed"
+    "comparison": 7.79,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
    }
   ],
   "OO_IO_variable_national": [
+   {
+    "lender": "Greater Bank",
+    "product": "Discounted Great Rate Home Loan - Variable Interest Only Owner Occupied",
+    "rate": 6.49,
+    "comparison": 6.44,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
+   },
    {
     "lender": "Qudos Bank",
     "product": "Low Cost Home Loan",
@@ -1505,17 +1513,17 @@
     "comparison": 6.74,
     "lvrMax": 90,
     "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
-    "rate": 6.69,
-    "comparison": 6.76,
-    "lvrMax": null,
-    "url": "https://bankofus.com.au/home-loans"
    }
   ],
   "OO_IO_fixed1_national": [
+   {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 1 Year Interest Only Owner Occupied",
+    "rate": 6.59,
+    "comparison": 8.32,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
+   },
    {
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
@@ -1541,23 +1549,23 @@
     "url": "https://bankofus.com.au/home-loans"
    },
    {
-    "lender": "Regional Australia Bank",
-    "product": "Home Loan (Fixed Owner Occupied)",
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 1 Year Interest Only Owner Occupied",
     "rate": 6.64,
-    "comparison": 6.58,
-    "lvrMax": 80,
-    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
-   },
-   {
-    "lender": "IMB Bank",
-    "product": "1 year Fixed Rate Home Loan",
-    "rate": 6.69,
-    "comparison": 6.8,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
+    "comparison": 8.18,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    }
   ],
   "OO_IO_fixed2_national": [
+   {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 2 Year Interest Only Owner Occupied",
+    "rate": 6.59,
+    "comparison": 8.17,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
+   },
    {
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
@@ -1583,20 +1591,12 @@
     "url": "https://bankofus.com.au/home-loans"
    },
    {
-    "lender": "Regional Australia Bank",
-    "product": "Home Loan (Fixed Owner Occupied)",
-    "rate": 6.67,
-    "comparison": 6.59,
-    "lvrMax": 80,
-    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
-   },
-   {
-    "lender": "IMB Bank",
-    "product": "2 year Fixed Rate Home Loan",
-    "rate": 6.69,
-    "comparison": 6.8,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 2 Year Interest Only Owner Occupied",
+    "rate": 6.64,
+    "comparison": 8.01,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    }
   ],
   "OO_IO_fixed3_national": [
@@ -1609,6 +1609,22 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 3 Year Interest Only Owner Occupied",
+    "rate": 6.59,
+    "comparison": 8.03,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 3 Year Interest Only Owner Occupied",
+    "rate": 6.64,
+    "comparison": 7.86,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
+   },
+   {
     "lender": "Bank of us",
     "product": "Flexidiscount Home Guarantee Scheme Home Loan",
     "rate": 6.64,
@@ -1623,25 +1639,25 @@
     "comparison": 6.74,
     "lvrMax": null,
     "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Bank of us",
-    "product": "Flexidiscount Home Loan",
-    "rate": 6.64,
-    "comparison": 6.7,
-    "lvrMax": 80,
-    "url": "https://bankofus.com.au/home-loans"
-   },
-   {
-    "lender": "Macquarie Bank",
-    "product": "Macquarie Basic Home Loan",
-    "rate": 6.69,
-    "comparison": 6.86,
-    "lvrMax": 80,
-    "url": "https://www.macquarie.com.au/home-loans/basic-home-loan.html"
    }
   ],
   "OO_IO_fixed5_national": [
+   {
+    "lender": "Greater Bank",
+    "product": "Ultimate Packaged Home Loan - Fixed 5 Year Interest Only Owner Occupied",
+    "rate": 6.69,
+    "comparison": 7.83,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/ultimate-home-loan"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Great Rate Home Loan - Fixed 5 Year Interest Only Owner Occupied",
+    "rate": 6.74,
+    "comparison": 7.65,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
+   },
    {
     "lender": "Macquarie Bank",
     "product": "Macquarie Basic Home Loan",
@@ -1665,24 +1681,8 @@
     "comparison": 6.89,
     "lvrMax": 90,
     "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
-   },
-   {
-    "lender": "AMP",
-    "product": "First Home Loan",
-    "rate": 6.93,
-    "comparison": 6.76,
-    "lvrMax": 80,
-    "url": "https://www.amp.com.au/home-loans/interest-rates-fees"
-   },
-   {
-    "lender": "AMP",
-    "product": "Professional Package",
-    "rate": 6.94,
-    "comparison": 7.16,
-    "lvrMax": 80,
-    "url": "https://www.amp.com.au/home-loans/interest-rates-fees"
    }
   ]
  },
- "medianInvestorVariable": 7.18
+ "medianInvestorVariable": 7.19
 }
