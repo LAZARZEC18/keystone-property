@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T21:59:42.644Z",
+ "updated": "2026-12-18T05:08:21.928Z",
  "lenders": 89,
- "rows": 7978,
+ "rows": 7947,
  "best": {
   "INV_PI_variable": [
    {
@@ -21,14 +21,6 @@
     "url": "https://move.bank/loans/home-loans"
    },
    {
-    "lender": "Qudos Bank",
-    "product": "Low Cost Home Loan",
-    "rate": 6.49,
-    "comparison": 6.49,
-    "lvrMax": 80,
-    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
-   },
-   {
     "lender": "Virgin Money",
     "product": "Lite Home Loan",
     "rate": 6.49,
@@ -43,6 +35,14 @@
     "comparison": null,
     "lvrMax": 80,
     "url": "https://move.bank/loans/home-loans"
+   },
+   {
+    "lender": "Easy Street",
+    "product": "Smart Sense Variable Home Loan - Investment (Principal and Interest)",
+    "rate": 6.54,
+    "comparison": 6.59,
+    "lvrMax": null,
+    "url": "https://easystreet.com.au/products/smart-sense-variable-home-loan/"
    }
   ],
   "INV_PI_fixed1": [
@@ -205,12 +205,12 @@
     "url": "https://www.ubank.com.au/home-loans/flex-fixed-rate-home-loans"
    },
    {
-    "lender": "Bank First",
-    "product": "Complete Home Loan Investment 5 year fixed LVR <80%",
-    "rate": 6.74,
-    "comparison": 6.82,
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.69,
+    "comparison": 7.41,
     "lvrMax": 80,
-    "url": "https://www.bankfirst.com.au/loans/home-loans/complete-home-loan-investment"
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "INV_IO_variable": [
@@ -323,20 +323,20 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.64,
+    "comparison": 7.78,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
+   },
+   {
     "lender": "Community First Bank",
-    "product": "GO Basic 2 Year Fixed Home Loan - Investment LVR 80% (Interest Only)",
+    "product": "Core 2 Year Fixed Home Loan - Investment LVR 80% (Interest Only)",
     "rate": 6.64,
     "comparison": 6.77,
     "lvrMax": 80,
     "url": "https://communityfirst.com.au/tools/rates-and-fees"
-   },
-   {
-    "lender": "Unity Bank",
-    "product": "Fixed Rate Home Loan - Property Investor - I/O - 24 mths",
-    "rate": 6.65,
-    "comparison": 6.75,
-    "lvrMax": null,
-    "url": "https://www.unity.bank/home-loans/invest-in-property/fixed-rate-home-loan-property-investor/"
    }
   ],
   "INV_IO_fixed3": [
@@ -349,6 +349,14 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.54,
+    "comparison": 7.66,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
+   },
+   {
     "lender": "Easy Street",
     "product": "3 Year Fixed Home Loan - Investment (Interest Only)",
     "rate": 6.54,
@@ -357,31 +365,31 @@
     "url": "https://easystreet.com.au/products/smart-sense-fixed-home-loan/"
    },
    {
-    "lender": "Community First Bank",
-    "product": "GO Basic 3 Year Fixed Home Loan - Investment LVR 80% (Interest Only)",
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
     "rate": 6.64,
-    "comparison": 6.73,
+    "comparison": 7.61,
     "lvrMax": 80,
-    "url": "https://communityfirst.com.au/tools/rates-and-fees"
+    "url": "https://www.nab.com.au/personal/home-loans"
    },
    {
-    "lender": "Maitland Mutual",
-    "product": "Package Home Loan",
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
     "rate": 6.64,
-    "comparison": 7.13,
+    "comparison": 7.69,
     "lvrMax": null,
-    "url": "https://www.themutual.com.au/borrow/home-loans/package-home-loan/"
-   },
-   {
-    "lender": "Unity Bank",
-    "product": "Fixed Rate Home Loan - Property Investor - I/O - 36 mths",
-    "rate": 6.65,
-    "comparison": 6.75,
-    "lvrMax": null,
-    "url": "https://unity.bank/home-loans/invest-in-property/fixed-rate-home-loan-property-investor/"
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "INV_IO_fixed5": [
+   {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.69,
+    "comparison": 7.58,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
+   },
    {
     "lender": "Macquarie Bank",
     "product": "Macquarie Basic Home Loan",
@@ -399,28 +407,20 @@
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
    },
    {
-    "lender": "Bank First",
-    "product": "Premier Package Home Loan Investment 5 year fixed IO LVR<80%",
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
     "rate": 6.79,
-    "comparison": 7.17,
+    "comparison": 7.46,
     "lvrMax": 80,
-    "url": "https://www.bankfirst.com.au/loans/home-loans/premier-package-home-loan"
+    "url": "https://www.nab.com.au/personal/home-loans"
    },
    {
-    "lender": "Ubank",
-    "product": "Flex - Fixed INV IO",
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
     "rate": 6.79,
-    "comparison": 6.95,
-    "lvrMax": 80,
-    "url": "https://www.ubank.com.au/home-loans/flex-fixed-rate-home-loans"
-   },
-   {
-    "lender": "Unity Bank",
-    "product": "Fixed Rate Home Loan - Property Investor - I/O - 60 mths",
-    "rate": 6.8,
-    "comparison": 6.9,
+    "comparison": 7.63,
     "lvrMax": null,
-    "url": "https://www.gcmutual.bank/products/home-loans/fixed-rate-home-loan-property-investor/"
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "OO_PI_variable": [
@@ -431,14 +431,6 @@
     "comparison": 6.24,
     "lvrMax": null,
     "url": "https://brokenhill.bank/choice-home-loan"
-   },
-   {
-    "lender": "Qudos Bank",
-    "product": "Low Cost Home Loan",
-    "rate": 6.29,
-    "comparison": 6.29,
-    "lvrMax": 80,
-    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
    },
    {
     "lender": "MoveBank",
@@ -463,6 +455,14 @@
     "comparison": 6.39,
     "lvrMax": 80,
     "url": "https://www.unity.bank/home-loans/buy-or-refinance/momentum-home-loan/"
+   },
+   {
+    "lender": "Virgin Money",
+    "product": "Lite Home Loan",
+    "rate": 6.34,
+    "comparison": 6.37,
+    "lvrMax": 80,
+    "url": "https://virginmoney.com.au/home-loans"
    }
   ],
   "OO_PI_fixed1": [
@@ -845,14 +845,6 @@
   ],
   "INV_PI_variable_national": [
    {
-    "lender": "Qudos Bank",
-    "product": "Low Cost Home Loan",
-    "rate": 6.49,
-    "comparison": 6.49,
-    "lvrMax": 80,
-    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
-   },
-   {
     "lender": "Virgin Money",
     "product": "Lite Home Loan",
     "rate": 6.49,
@@ -883,6 +875,14 @@
     "comparison": 6.6,
     "lvrMax": null,
     "url": "https://up.com.au/home-loans"
+   },
+   {
+    "lender": "Greater Bank",
+    "product": "Discounted Great Rate Home Loan - Variable Investment",
+    "rate": 6.69,
+    "comparison": 6.7,
+    "lvrMax": null,
+    "url": "https://www.greater.com.au/personal/home-loans/investment-great-rate-home-loan"
    }
   ],
   "INV_PI_fixed1_national": [
@@ -995,20 +995,20 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.54,
+    "comparison": 7.54,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
+   },
+   {
     "lender": "Ubank",
     "product": "Flex - Fixed INV P&I",
     "rate": 6.54,
     "comparison": 6.88,
     "lvrMax": 80,
     "url": "https://www.ubank.com.au/home-loans/flex-fixed-rate-home-loans"
-   },
-   {
-    "lender": "IMB Bank",
-    "product": "3 year Fixed Rate Home Loan",
-    "rate": 6.59,
-    "comparison": 6.99,
-    "lvrMax": 90,
-    "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
    }
   ],
   "INV_PI_fixed5_national": [
@@ -1045,12 +1045,12 @@
     "url": "https://www.ubank.com.au/home-loans/flex-fixed-rate-home-loans"
    },
    {
-    "lender": "Bank First",
-    "product": "Complete Home Loan Investment 5 year fixed LVR <80%",
-    "rate": 6.74,
-    "comparison": 6.82,
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.69,
+    "comparison": 7.41,
     "lvrMax": 80,
-    "url": "https://www.bankfirst.com.au/loans/home-loans/complete-home-loan-investment"
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "INV_IO_variable_national": [
@@ -1079,20 +1079,20 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
-    "lender": "Qudos Bank",
-    "product": "Low Cost Home Loan",
-    "rate": 6.74,
-    "comparison": 6.6,
-    "lvrMax": 80,
-    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
-   },
-   {
     "lender": "Bendigo Bank",
     "product": "Bendigo Flex Home Loan (Retail)",
     "rate": 6.78,
     "comparison": 6.97,
     "lvrMax": 80,
     "url": "https://www.bendigobank.com.au/personal/home-loans/flex/"
+   },
+   {
+    "lender": "Bendigo Bank",
+    "product": "Bendigo Flex Home Loan",
+    "rate": 6.78,
+    "comparison": 6.94,
+    "lvrMax": 80,
+    "url": "https://www.brokers.bendigobank.com.au/"
    }
   ],
   "INV_IO_fixed1_national": [
@@ -1147,6 +1147,22 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.64,
+    "comparison": 7.78,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
+   },
+   {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.69,
+    "comparison": 7.62,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
+   },
+   {
     "lender": "ANZ",
     "product": "Fixed Rate home loan",
     "rate": 6.69,
@@ -1161,22 +1177,6 @@
     "comparison": 7.04,
     "lvrMax": 90,
     "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
-   },
-   {
-    "lender": "Hume Bank",
-    "product": "MyBlue 2 Year Fix Investment I/O (60.01 - 80.00% LVR)",
-    "rate": 6.69,
-    "comparison": 6.81,
-    "lvrMax": 80,
-    "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
-   },
-   {
-    "lender": "Bendigo Bank",
-    "product": "Bendigo Express Home Loan",
-    "rate": 6.74,
-    "comparison": 6.76,
-    "lvrMax": null,
-    "url": "https://www.bendigobank.com.au/personal/home-loans/express-home-loan/"
    }
   ],
   "INV_IO_fixed3_national": [
@@ -1189,39 +1189,47 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
-    "lender": "Macquarie Bank",
-    "product": "Macquarie Basic Home Loan",
-    "rate": 6.69,
-    "comparison": 6.86,
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.54,
+    "comparison": 7.66,
     "lvrMax": 80,
-    "url": "https://www.macquarie.com.au/home-loans/basic-home-loan.html"
+    "url": "https://www.nab.com.au/personal/home-loans"
    },
    {
-    "lender": "Macquarie Bank",
-    "product": "Macquarie Offset Home Loan",
-    "rate": 6.69,
-    "comparison": 7.08,
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.64,
+    "comparison": 7.61,
     "lvrMax": 80,
-    "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
+    "url": "https://www.nab.com.au/personal/home-loans"
    },
    {
-    "lender": "Ubank",
-    "product": "Flex - Fixed INV IO",
-    "rate": 6.69,
-    "comparison": 6.91,
-    "lvrMax": 80,
-    "url": "https://www.ubank.com.au/home-loans/flex-fixed-rate-home-loans"
-   },
-   {
-    "lender": "Greater Bank",
-    "product": "Ultimate Packaged Home Loan - Fixed 3 Year Interest Only Investment",
-    "rate": 6.74,
-    "comparison": 8.33,
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.64,
+    "comparison": 7.69,
     "lvrMax": null,
-    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
+    "url": "https://www.nab.com.au/personal/home-loans"
+   },
+   {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.69,
+    "comparison": 7.53,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "INV_IO_fixed5_national": [
+   {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.69,
+    "comparison": 7.58,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
+   },
    {
     "lender": "Macquarie Bank",
     "product": "Macquarie Basic Home Loan",
@@ -1239,39 +1247,23 @@
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
    },
    {
-    "lender": "Bank First",
-    "product": "Premier Package Home Loan Investment 5 year fixed IO LVR<80%",
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
     "rate": 6.79,
-    "comparison": 7.17,
+    "comparison": 7.46,
     "lvrMax": 80,
-    "url": "https://www.bankfirst.com.au/loans/home-loans/premier-package-home-loan"
+    "url": "https://www.nab.com.au/personal/home-loans"
    },
    {
-    "lender": "Ubank",
-    "product": "Flex - Fixed INV IO",
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
     "rate": 6.79,
-    "comparison": 6.95,
-    "lvrMax": 80,
-    "url": "https://www.ubank.com.au/home-loans/flex-fixed-rate-home-loans"
-   },
-   {
-    "lender": "Greater Bank",
-    "product": "Ultimate Packaged Home Loan - Fixed 5 Year Interest Only Investment",
-    "rate": 6.89,
-    "comparison": 8.12,
+    "comparison": 7.63,
     "lvrMax": null,
-    "url": "https://www.greater.com.au/personal/home-loans/investment-ultimate-home-loan"
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "OO_PI_variable_national": [
-   {
-    "lender": "Qudos Bank",
-    "product": "Low Cost Home Loan",
-    "rate": 6.29,
-    "comparison": 6.29,
-    "lvrMax": 80,
-    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
-   },
    {
     "lender": "Virgin Money",
     "product": "Lite Home Loan",
@@ -1303,6 +1295,14 @@
     "comparison": 6.32,
     "lvrMax": 80,
     "url": "https://www.unloan.com.au/"
+   },
+   {
+    "lender": "Newcastle Permanent",
+    "product": "Real Deal Home Loan Principal and Interest",
+    "rate": 6.44,
+    "comparison": 6.48,
+    "lvrMax": 80,
+    "url": "https://www.newcastlepermanent.com.au/personal/home-loans/real-deal-home-loan"
    }
   ],
   "OO_PI_fixed1_national": [
@@ -1423,12 +1423,12 @@
     "url": "https://www.ubank.com.au/home-loans/flex-fixed-rate-home-loans"
    },
    {
-    "lender": "Bank First",
-    "product": "Premier Package Home Loan Owner Occupied 3 year fixed LVR <80%",
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
     "rate": 6.44,
-    "comparison": 7,
+    "comparison": 7.3,
     "lvrMax": 80,
-    "url": "https://www.bankfirst.com.au/loans/home-loans/premier-package-home-loan"
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "OO_PI_fixed5_national": [
@@ -1483,14 +1483,6 @@
     "url": "https://www.greater.com.au/personal/home-loans/great-rate-home-loan"
    },
    {
-    "lender": "Qudos Bank",
-    "product": "Low Cost Home Loan",
-    "rate": 6.54,
-    "comparison": 6.4,
-    "lvrMax": 80,
-    "url": "https://www.qudosbank.com.au/products/home-loans/low-cost-home-loan"
-   },
-   {
     "lender": "Bendigo Bank",
     "product": "First Home Buyers (Bendigo Complete Home Loan)",
     "rate": 6.68,
@@ -1512,6 +1504,14 @@
     "rate": 6.69,
     "comparison": 6.74,
     "lvrMax": 90,
+    "url": "https://bankofus.com.au/home-loans"
+   },
+   {
+    "lender": "Bank of us",
+    "product": "Flexidiscount Home Guarantee Scheme Home Loan",
+    "rate": 6.69,
+    "comparison": 6.76,
+    "lvrMax": null,
     "url": "https://bankofus.com.au/home-loans"
    }
   ],
