@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:30:33.753Z",
+ "updated": "2026-12-21T05:23:01.156Z",
  "lenders": 88,
  "rows": 7933,
  "best": {
@@ -58,7 +58,7 @@
     "lender": "Coastline Bank",
     "product": "Fixed Rate Investment Loan",
     "rate": 6.49,
-    "comparison": 6.87,
+    "comparison": 6.78,
     "lvrMax": 80,
     "url": "https://www.coastline.com.au/personal/home-loans"
    },
@@ -124,7 +124,7 @@
     "lender": "Coastline Bank",
     "product": "Fixed Rate Investment Loan",
     "rate": 6.49,
-    "comparison": 6.85,
+    "comparison": 6.77,
     "lvrMax": 80,
     "url": "https://www.coastline.com.au/personal/home-loans"
    }
