@@ -1,36 +1,36 @@
 {
- "started": "2026-12-26T05:42:06.584Z",
+ "started": "2026-12-26T12:51:46.212Z",
  "jobs": {
   "rates": {
    "ok": true,
-   "ms": 96996,
-   "note": "7269 rates, 77 lenders"
+   "ms": 85966,
+   "note": "7277 rates, 77 lenders"
   },
   "rba": {
    "ok": true,
-   "ms": 2678,
+   "ms": 2801,
    "note": "cash 4.85"
   },
   "news": {
    "ok": false,
-   "ms": 5800,
+   "ms": 5916,
    "error": "only 8 headlines"
   },
   "index": {
    "ok": true,
-   "ms": 871,
+   "ms": 814,
    "note": "2026-12-26: month-end 30 November 2026"
   },
   "publish-market": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "note": null
   },
   "weekly": {
    "ok": true,
-   "ms": 2,
+   "ms": 3,
    "note": "2026-12-21"
   }
  },
- "finished": "2026-12-26T05:43:52.933Z"
+ "finished": "2026-12-26T12:53:21.716Z"
 }
