@@ -1,17 +1,9 @@
 {
- "updated": "2026-12-30T06:05:49.111Z",
- "lenders": 74,
- "rows": 6999,
+ "updated": "2026-12-30T14:10:32.994Z",
+ "lenders": 69,
+ "rows": 6512,
  "best": {
   "INV_PI_variable": [
-   {
-    "lender": "Northern Inland Credit Union",
-    "product": "Value Home Loan - Investment",
-    "rate": 6.39,
-    "comparison": 6.43,
-    "lvrMax": null,
-    "url": "https://www.nicu.com.au/home-loans/value-home-loan"
-   },
    {
     "lender": "MoveBank",
     "product": "Investor P&I No Offset Mortgage",
@@ -43,6 +35,14 @@
     "comparison": 6.59,
     "lvrMax": null,
     "url": "https://easystreet.com.au/products/smart-sense-variable-home-loan/"
+   },
+   {
+    "lender": "Unloan",
+    "product": "Home Loan",
+    "rate": 6.54,
+    "comparison": 6.47,
+    "lvrMax": 80,
+    "url": "https://www.unloan.com.au/"
    }
   ],
   "INV_PI_fixed1": [
@@ -265,14 +265,6 @@
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
-    "lender": "Maitland Mutual",
-    "product": "Package Home Loan",
-    "rate": 6.54,
-    "comparison": 7.16,
-    "lvrMax": null,
-    "url": "https://www.themutual.com.au/borrow/home-loans/package-home-loan/"
-   },
-   {
     "lender": "ANZ",
     "product": "Fixed Rate home loan",
     "rate": 6.64,
@@ -295,6 +287,14 @@
     "comparison": 7.07,
     "lvrMax": 90,
     "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
+   },
+   {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.79,
+    "comparison": 7.9,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "INV_IO_fixed2": [
@@ -305,14 +305,6 @@
     "comparison": 6.57,
     "lvrMax": null,
     "url": "https://easystreet.com.au/products/smart-sense-fixed-home-loan/"
-   },
-   {
-    "lender": "Maitland Mutual",
-    "product": "Package Home Loan",
-    "rate": 6.54,
-    "comparison": 7.13,
-    "lvrMax": null,
-    "url": "https://www.themutual.com.au/borrow/home-loans/package-home-loan/"
    },
    {
     "lender": "Regional Australia Bank",
@@ -337,6 +329,14 @@
     "comparison": 6.75,
     "lvrMax": null,
     "url": "https://www.unity.bank/home-loans/invest-in-property/fixed-rate-home-loan-property-investor/"
+   },
+   {
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.69,
+    "comparison": 7.62,
+    "lvrMax": 80,
+    "url": "https://www.nab.com.au/personal/home-loans"
    }
   ],
   "INV_IO_fixed3": [
@@ -467,28 +467,12 @@
   ],
   "OO_PI_fixed1": [
    {
-    "lender": "Northern Inland Credit Union",
-    "product": "Value Home Loan - Fixed 12M",
-    "rate": 5.99,
-    "comparison": 5.87,
-    "lvrMax": null,
-    "url": "https://www.nicu.com.au/home-loans/value-home-loan-1-year-fixed-special-offer"
-   },
-   {
     "lender": "The Capricornian",
     "product": "Premium Choice Home Loan",
     "rate": 6.34,
     "comparison": 7.24,
     "lvrMax": 80,
     "url": "https://www.capricornian.com.au/loans/home-loans/premium-choice-loan/"
-   },
-   {
-    "lender": "Maitland Mutual",
-    "product": "Package Home Loan",
-    "rate": 6.34,
-    "comparison": 6.97,
-    "lvrMax": null,
-    "url": "https://www.themutual.com.au/borrow/home-loans/package-home-loan/"
    },
    {
     "lender": "Summerland Bank",
@@ -505,6 +489,22 @@
     "comparison": 6.55,
     "lvrMax": 80,
     "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
+   },
+   {
+    "lender": "Summerland Bank",
+    "product": "Fixed Rate Loan",
+    "rate": 6.39,
+    "comparison": 6.63,
+    "lvrMax": null,
+    "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
+   },
+   {
+    "lender": "Summerland Bank",
+    "product": "Fixed Rate Loan",
+    "rate": 6.39,
+    "comparison": 6.73,
+    "lvrMax": null,
+    "url": "https://summerland.com.au/my-banking/home-loans/fixed-rate-home-loan"
    }
   ],
   "OO_PI_fixed2": [
@@ -903,14 +903,6 @@
     "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
    },
    {
-    "lender": "Hume Bank",
-    "product": "MyBlue 1 Year Fix Investment P+I (60.01 - 80.00% LVR)",
-    "rate": 6.59,
-    "comparison": 6.81,
-    "lvrMax": 80,
-    "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
-   },
-   {
     "lender": "Macquarie Bank",
     "product": "Macquarie Basic Home Loan",
     "rate": 6.64,
@@ -925,6 +917,14 @@
     "comparison": 6.97,
     "lvrMax": 80,
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
+   },
+   {
+    "lender": "Up",
+    "product": "Home Loan",
+    "rate": 6.7,
+    "comparison": 6.61,
+    "lvrMax": null,
+    "url": "https://up.com.au/home-loans"
    }
   ],
   "INV_PI_fixed2_national": [
@@ -1121,18 +1121,18 @@
     "url": "https://www.imb.com.au/home-loans/living-in/fixed-rate-home-loan"
    },
    {
-    "lender": "Hume Bank",
-    "product": "MyBlue 1 Year Fix Investment I/O (60.01 - 80.00% LVR)",
-    "rate": 6.69,
-    "comparison": 6.82,
+    "lender": "NAB",
+    "product": "Tailored Home Loan",
+    "rate": 6.79,
+    "comparison": 7.9,
     "lvrMax": 80,
-    "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
+    "url": "https://www.nab.com.au/personal/home-loans"
    },
    {
     "lender": "NAB",
     "product": "Tailored Home Loan",
     "rate": 6.79,
-    "comparison": 7.9,
+    "comparison": 7.72,
     "lvrMax": 80,
     "url": "https://www.nab.com.au/personal/home-loans"
    }
@@ -1289,20 +1289,20 @@
     "url": "https://up.com.au/home-loans"
    },
    {
-    "lender": "Hume Bank",
-    "product": "LiteBlue Deposit Scheme O/Occ P+I (up to 98%LVR)",
-    "rate": 6.49,
-    "comparison": 6.5,
-    "lvrMax": 98,
-    "url": "https://www.humebank.com.au/personal/home-loans/liteblue-variable-rate-home-loan"
+    "lender": "Regional Australia Bank",
+    "product": "Home Loan (Non Offset)",
+    "rate": 6.54,
+    "comparison": 6.57,
+    "lvrMax": 80,
+    "url": "https://www.regionalaustraliabank.com.au/home-loans/regional-australia-bank-home-loan"
    },
    {
-    "lender": "Hume Bank",
-    "product": "LiteBlue Fhb Non Scheme O/Occ P+I (up to 95%LVR)",
-    "rate": 6.49,
-    "comparison": 6.5,
-    "lvrMax": 95,
-    "url": "https://www.humebank.com.au/personal/home-loans/liteblue-variable-rate-home-loan"
+    "lender": "ING Bank",
+    "product": "Mortgage Simplifier",
+    "rate": 6.54,
+    "comparison": 6.57,
+    "lvrMax": 80,
+    "url": "https://www.ing.com.au/home-loans/mortgage-simplifier.html"
    }
   ],
   "OO_PI_fixed1_national": [
@@ -1339,12 +1339,12 @@
     "url": "https://www.macquarie.com.au/home-loans/offset-home-loan.html"
    },
    {
-    "lender": "Hume Bank",
-    "product": "MyBlue 1 Year Fix O/Occ P+I (60.01 -80.00% LVR)",
-    "rate": 6.49,
-    "comparison": 6.67,
-    "lvrMax": 80,
-    "url": "https://www.humebank.com.au/personal/home-loans/myblue-fixed-rate-home-loan"
+    "lender": "Up",
+    "product": "Home Loan",
+    "rate": 6.55,
+    "comparison": 6.46,
+    "lvrMax": null,
+    "url": "https://up.com.au/home-loans"
    }
   ],
   "OO_PI_fixed2_national": [
@@ -1684,5 +1684,5 @@
    }
   ]
  },
- "medianInvestorVariable": 7.14
+ "medianInvestorVariable": 7.19
 }
