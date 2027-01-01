@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T23:29:13.728Z",
- "lenders": 67,
- "rows": 6529,
+ "updated": "2027-01-01T06:40:28.418Z",
+ "lenders": 66,
+ "rows": 6460,
  "best": {
   "INV_PI_variable": [
    {
@@ -1071,20 +1071,20 @@
     "url": "https://www.bankfirst.com.au/loans/home-loans/basic-home-loan-investment"
    },
    {
-    "lender": "MyState Bank",
-    "product": "Basic Variable Loan",
+    "lender": "ME Bank",
+    "product": "CompleteME Home Loan",
     "rate": 6.84,
-    "comparison": 6.89,
+    "comparison": 7.2,
     "lvrMax": 80,
-    "url": "https://mystate.com.au/home-loans/basic-variable-home-loan/"
+    "url": "https://www.mebank.com.au/home-loans/"
    },
    {
-    "lender": "MyState Bank",
-    "product": "Special Residential Variable Loan",
+    "lender": "ME Bank",
+    "product": "CompleteME Home Loan",
     "rate": 6.84,
-    "comparison": 6.89,
+    "comparison": 7.2,
     "lvrMax": 80,
-    "url": "https://mystate.com.au/home-loans/special-residential-home-loan/"
+    "url": "https://www.mebank.com.au/home-loans/"
    },
    {
     "lender": "ME Bank",
